@@ -1,5 +1,11 @@
 # dictionaries/wiktionary/ — English Wiktionary extracts, one source
 
+> **Superseded (2026-12-06)** by the `wiktionary-YYYY-MM-DD` Releases
+> (`../../wiktionary-build/README.md`): the same English Wiktionary content,
+> built for every Lichtung language, with one clean sense per line instead
+> of article HTML. The Lichtung app reads the Releases, not this folder.
+> Whether to delete this folder is the owner's call.
+
 Twelve StarDict dictionaries for languages the WikDict mirror has no
 headword dictionary for (see `../wikdict/`). All come from one place, so
 the source, license and checksums are recorded once, here, instead of per
